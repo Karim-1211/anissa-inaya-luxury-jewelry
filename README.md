@@ -9,7 +9,7 @@
 **A premium e-commerce website for Swiss customers, with an AI concierge who listens, talks and sells, and automation that runs the business behind it.**
 
 [![Live demo](https://img.shields.io/badge/Live%20demo-jewelry.anissa--inaya.workers.dev-B08D57?style=for-the-badge&logo=cloudflare&logoColor=white)](https://jewelry.anissa-inaya.workers.dev)
-[![Watch the film](https://img.shields.io/badge/Watch%20the%20film-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/channel/UCqnGajGa09WvOYd7Pv4Peiw)
+[![Watch the film](https://img.shields.io/badge/Watch%20the%20film-YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/M9L0LNEOw8Q)
 [![Built by DeepTechArt](https://img.shields.io/badge/Built%20by-DeepTechArt-7B3FE4?style=for-the-badge)](https://deeptechart.com)
 
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -39,25 +39,28 @@
 <table>
 <tr>
 <td align="center" width="50%">
-<a href="https://www.youtube.com/channel/UCqnGajGa09WvOYd7Pv4Peiw"><img src="assets/video-thumbnail-en.jpg" alt="Watch the English film" width="100%"></a>
+<a href="https://youtu.be/M9L0LNEOw8Q"><img src="assets/video-thumbnail-en.jpg" alt="Watch the English film" width="100%"></a>
 <br><b>🇬🇧 English — 3:40</b><br><sub>Watch on YouTube</sub>
 </td>
 <td align="center" width="50%">
-<a href="https://www.youtube.com/channel/UCqnGajGa09WvOYd7Pv4Peiw"><img src="assets/video-thumbnail-fr.jpg" alt="Regarder le film en français" width="100%"></a>
+<a href="https://youtu.be/4-VtyuWe1-U"><img src="assets/video-thumbnail-fr.jpg" alt="Regarder le film en français" width="100%"></a>
 <br><b>🇫🇷 Français — 4:20</b><br><sub>Regarder sur YouTube</sub>
 </td>
 </tr>
 </table>
 
+<a href="https://youtube.com/shorts/69uwsH-YM_s"><img src="assets/short-thumbnail.jpg" alt="Watch the 1-minute Short" width="220"></a>
+<br><b>📱 The 1-minute Short</b><br><sub>A real voice sale, in under a minute</sub>
+
 </div>
 
-| Chapter | | Chapter | |
+| English film | | | |
 |---|---|---|---|
-| 0:00 | Intro | 2:22 | What Anissa did in one minute |
-| 0:10 | Website design | 2:35 | Automatic emails |
-| 0:22 | Pop-up lead capture | 2:51 | The owner's dashboard |
-| 0:32 | Meet Anissa | 3:18 | Why it matters + contact |
-| 0:43 | Live demo: a real voice conversation | | |
+| [0:00](https://youtu.be/M9L0LNEOw8Q?t=0) | Intro | [2:22](https://youtu.be/M9L0LNEOw8Q?t=142) | What Anissa did in one minute |
+| [0:10](https://youtu.be/M9L0LNEOw8Q?t=10) | Website design | [2:35](https://youtu.be/M9L0LNEOw8Q?t=155) | Automatic emails |
+| [0:22](https://youtu.be/M9L0LNEOw8Q?t=22) | Pop-up lead capture | [2:51](https://youtu.be/M9L0LNEOw8Q?t=171) | The owner's dashboard |
+| [0:32](https://youtu.be/M9L0LNEOw8Q?t=32) | Meet Anissa | [3:18](https://youtu.be/M9L0LNEOw8Q?t=198) | Why it matters + contact |
+| [0:43](https://youtu.be/M9L0LNEOw8Q?t=43) | Live demo: a real voice conversation | | |
 
 ---
 
